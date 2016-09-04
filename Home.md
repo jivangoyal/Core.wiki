@@ -17,3 +17,19 @@ Minimal requirements to configure project with ASP.NET Core, it require a projec
 * project.json
 
 Where Program.cs is entry point that further create a host configured with Kestrel and Startup settings defined in Startup.cs having service configuration.  And project.json must have packages defined for .Net Core 1.0, ASP.NET core and Kestrel with framework netcoreapp and buildoption emitEntryPoint enabled are sufficient minimal settings to run a hello world web app running by default on port 5000.
+
+Till now more technologies has been added.
+
+Also, following more technologies are expected to be included in this project:
+* Swashbuckle
+* IoC container
+* Redis
+* NLog and Logging
+* Nginx
+* AutoMapper
+* NUnit
+* Moq
+* Exceptions handling
+* Webhooks
+* Docker
+* Travis CI
