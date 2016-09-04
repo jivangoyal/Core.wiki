@@ -33,3 +33,5 @@ Also, following more technologies are expected to be included in this project:
 * Webhooks
 * Docker
 * Travis CI
+* Appveyor
+* Teamcity
