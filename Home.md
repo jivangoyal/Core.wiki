@@ -1,0 +1,19 @@
+Welcome to the Demo-master wiki!
+
+This demo is tried to create with requirement of minimal configuration to explore Asp.Net Core with MVC. In this demo its tried to utilize the best features of ASP.NET Core available, with widely accepted other open source technologies that best best fits with ASP.NET Core.
+
+Currently it has configured following technologies:
+* ASP.NET Core 1.0
+* Kestrel
+* MVC
+* Razor
+* Sass
+* Bootstrap Sass
+
+**Project Configuration explained:**
+Minimal requirements to configure project with ASP.NET Core, it require a project to be created with
+* Program.cs
+* Startup.cs
+* project.json
+
+Where Program.cs is entry point that further create a host configured with Kestrel and Startup settings defined in Startup.cs having service configuration.  And project.json must have packages defined for .Net Core 1.0, ASP.NET core and Kestrel with framework netcoreapp and buildoption emitEntryPoint enabled are sufficient minimal settings to run a hello world web app running by default on port 5000.
