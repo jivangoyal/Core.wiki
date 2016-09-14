@@ -45,8 +45,7 @@ e.g
 		"AppSettings": {
 			"Title": "My ASP.NET Core Application"
 		},
-		
-		"Data": {
+                "Data": {
 			"DefaultConnection": {
 				"ConnectionString": "data source=.;
 					initial catalog=Northwind;integrated security=true"
