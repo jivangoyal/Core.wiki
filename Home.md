@@ -36,7 +36,7 @@ Also, following more technologies are expected to be included in this project:
 * Appveyor
 * Teamcity
 
-References:
+Brief Description:
 * [project.json file wiki](https://github.com/aspnet/Home/wiki/Project.json-file)
 * appsettings.json : consisting of 2 sections i.e. (i) AppSettings (ii) Data 
 e.g
@@ -54,3 +54,7 @@ e.g
 		}
 
 Usage: Stored values can be read using ConfigurationBuilder and IConfiguration
+* Startup.cs: 
+  (i) constructor: loads ConfigurationBuilder class and json settings read by class
+  (ii) ConfigureServices: Adds plugs e.g. AddMvc, AddEntityFramework, AddSqlServer etc
+  (iii) Configure: Add application configurations e.g. MVC routing 
