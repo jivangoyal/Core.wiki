@@ -35,3 +35,6 @@ Also, following more technologies are expected to be included in this project:
 * Travis CI
 * Appveyor
 * Teamcity
+
+References:
+* [project.json file wiki](https://github.com/aspnet/Home/wiki/Project.json-file)
