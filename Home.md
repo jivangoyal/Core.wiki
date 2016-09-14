@@ -55,6 +55,6 @@ e.g
 
 Usage: Stored values can be read using ConfigurationBuilder and IConfiguration
 * Startup.cs: 
-  (i) constructor: loads ConfigurationBuilder class and json settings read by class
-  (ii) ConfigureServices: Adds plugs e.g. AddMvc, AddEntityFramework, AddSqlServer etc
-  (iii) Configure: Add application configurations e.g. MVC routing 
+  1. constructor: loads ConfigurationBuilder class and json settings read by class
+  2. ConfigureServices: Adds plugs e.g. AddMvc, AddEntityFramework, AddSqlServer etc
+  3. Configure: Add application configurations e.g. MVC routing 
