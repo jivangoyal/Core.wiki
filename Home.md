@@ -36,7 +36,7 @@ Also, following more technologies are expected to be included in this project:
 * Appveyor
 * Teamcity
 
-Brief Description:
+**Brief Description:**
 * [project.json file wiki](https://github.com/aspnet/Home/wiki/Project.json-file)
 * appsettings.json : consisting of 2 sections i.e. (i) AppSettings (ii) Data 
 e.g
