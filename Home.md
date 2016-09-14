@@ -41,15 +41,16 @@ References:
 * appsettings.json : consisting of 2 sections i.e. (i) AppSettings (ii) Data 
 e.g
 
-	{
-		"AppSettings": {
-			"Title": "My ASP.NET Core Application"
-		},
-                "Data": {
-			"DefaultConnection": {
-				"ConnectionString": "data source=.;
-					initial catalog=Northwind;integrated security=true"
+		{
+			"AppSettings": {
+				"Title": "My ASP.NET Core Application"
+			},		
+			"Data": {
+				"DefaultConnection": {
+					"ConnectionString": "data source=.;
+						initial catalog=Northwind;integrated security=true"
+				}
 			}
 		}
-	}
+
 Usage: Stored values can be read using ConfigurationBuilder and IConfiguration
