@@ -40,6 +40,7 @@ References:
 * [project.json file wiki](https://github.com/aspnet/Home/wiki/Project.json-file)
 * appsettings.json : consisting of 2 sections i.e. (i) AppSettings (ii) Data 
 e.g
+
 	{
 		"AppSettings": {
 			"Title": "My ASP.NET Core Application"
