@@ -38,6 +38,7 @@ Also, following more technologies are expected to be included in this project:
 
 **Brief Description:**
 * [project.json file wiki](https://github.com/aspnet/Home/wiki/Project.json-file)
+* [project.lock.json wiki](https://github.com/jivangoyal/Demo-master/wiki/project.lock.json)
 * appsettings.json : consisting of 2 sections i.e. (i) AppSettings (ii) Data 
 e.g
 
