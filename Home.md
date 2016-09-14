@@ -25,7 +25,7 @@ Also, following more technologies are expected to be included in this project:
 * IoC container
 * Redis
 * NLog and Logging
-* Nginx
+* [Nginx](http://rehansaeed.com/nginx-asp-net-core-depth)
 * AutoMapper
 * NUnit
 * Moq
