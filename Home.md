@@ -26,7 +26,7 @@ Also, following more technologies are expected to be included in this project:
 * [Redis](http://redis.io/) | [StackExchange.Redis](https://github.com/StackExchange/StackExchange.Redis)
 * NLog and Logging
 * [Nginx](http://rehansaeed.com/nginx-asp-net-core-depth)
-* AutoMapper
+* [Automapper](http://automapper.org/)
 * [FluentValidation](https://github.com/JeremySkinner/FluentValidation)
 * NUnit
 * Moq
