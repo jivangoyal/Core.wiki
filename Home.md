@@ -23,10 +23,11 @@ Till now more technologies has been added.
 Also, following more technologies are expected to be included in this project:
 * Swashbuckle
 * IoC container
-* Redis
+* [Redis](http://redis.io/) | [StackExchange.Redis](https://github.com/StackExchange/StackExchange.Redis)
 * NLog and Logging
 * [Nginx](http://rehansaeed.com/nginx-asp-net-core-depth)
 * AutoMapper
+* [FluentValidation](https://github.com/JeremySkinner/FluentValidation)
 * NUnit
 * Moq
 * Exceptions handling
