@@ -14,6 +14,6 @@ Now verify, docker installed by executing command:
 
 * `[ec2-user]$ docker info`
 
-if all correct, it will return lot of information about docker install
+if all correct, it will return lot of information about docker install without any errors.
 
 
