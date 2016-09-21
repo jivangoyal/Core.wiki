@@ -28,6 +28,7 @@ Also, following more technologies are expected to be included in this project:
 * [Nginx](http://rehansaeed.com/nginx-asp-net-core-depth)
 * [Automapper](http://automapper.org/)
 * [FluentValidation](https://github.com/JeremySkinner/FluentValidation)
+* OAuth 2
 * NUnit
 * Moq
 * Exceptions handling
