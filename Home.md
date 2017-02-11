@@ -7,7 +7,7 @@ Currently it has configured following technologies:
 * Kestrel
 * MVC
 * Razor
-* Sass
+* [Sass](https://leejames.wordpress.com/2016/05/09/working-with-sass-in-visual-studio-2015/)
 * Bootstrap Sass
 
 **Project Configuration explained:**
