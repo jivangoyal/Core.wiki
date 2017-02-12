@@ -65,4 +65,4 @@ Usage: Stored values can be read using ConfigurationBuilder and IConfiguration
 
 
 Other useful references:
-[Various JSON files in ASP.NET 5](http://www.talkingdotnet.com/various-configuration-json-files-in-asp-net-5/)
+* [Various JSON files in ASP.NET 5](http://www.talkingdotnet.com/various-configuration-json-files-in-asp-net-5/)
