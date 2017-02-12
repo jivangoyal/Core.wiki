@@ -66,10 +66,10 @@ Usage: Stored values can be read using ConfigurationBuilder and IConfiguration
 
 Other useful references:
 * [Various JSON files in ASP.NET 5](http://www.talkingdotnet.com/various-configuration-json-files-in-asp-net-5/): 
-# Global.json
-# appsetting.json
-# Project.json
-# launchsetting.json
-# bower.json
-# package.json
-# hosting.json
+* Global.json
+* appsetting.json
+* Project.json
+* launchsetting.json
+* bower.json
+* package.json
+* hosting.json
