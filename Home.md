@@ -62,3 +62,7 @@ Usage: Stored values can be read using ConfigurationBuilder and IConfiguration
   1. constructor: loads ConfigurationBuilder class and json settings read by class
   2. ConfigureServices: Adds plugs e.g. AddMvc, AddEntityFramework, AddSqlServer etc
   3. Configure: Add application configurations e.g. MVC routing 
+
+
+Other useful references:
+[Various JSON files in ASP.NET 5](http://www.talkingdotnet.com/various-configuration-json-files-in-asp-net-5/)
